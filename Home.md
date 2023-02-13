@@ -1,1 +1,1 @@
-Welcome to the smd-home-2022-11 wiki!
+# 대학교 홈페이지 리뉴얼 프로젝트
